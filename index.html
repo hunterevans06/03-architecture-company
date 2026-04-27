@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Stonework Architecture Co.</title>
+	<meta name="description" content="Stonework Architecture Co. designs modern residential and commercial spaces.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+	<div class="wrapper">
+		<header>
+			<img src="images/logo.png" srcset="images/logo.png 1x, images/logo@2x.png 2x, images/logo@3x.png 3x" alt="Stonework Architecture Co. logo" class="logo">
+			<h1 class="company-name">Stonework Architecture Co.</h1>
+			<p class="tagline">Designing spaces since 2010</p>
+		</header>
+
+		<nav>
+			<ul>
+				<li><a href="index.html" class="active">Home</a></li>
+				<li><a href="#projects">Projects</a></li>
+				<li><a href="#services">Services</a></li>
+				<li><a href="#about">About</a></li>
+				<li><a href="#contact">Contact</a></li>
+			</ul>
+		</nav>
+
+		<main>
+			<picture class="hero">
+				<source media="(min-width: 1200px)" srcset="images/pngtree-background-of-simple-illustrative-lines-for-construction-and-architectural-contracting-image_16117253.jpg">
+				<source media="(min-width: 600px)" srcset="images/pngtree-background-of-simple-illustrative-lines-for-construction-and-architectural-contracting-image_16117253.jpg">
+				<img src="images/pngtree-background-of-simple-illustrative-lines-for-construction-and-architectural-contracting-image_16117253.jpg" alt="Modern concrete and glass building exterior with tall windows">
+			</picture>
+
+			<section class="intro">
+				<h2>Thoughtful design, built to last.</h2>
+				<p>We build spaces that balance form and function. From residential renovations to full-scale commercial builds, our team partners with clients across every step of the process.</p>
+			</section>
+
+			<section class="video-section">
+				<h2>A Word From Our Founder</h2>
+				<div class="video-wrap">
+					<video controls preload="metadata" poster="images/pngtree-background-of-simple-illustrative-lines-for-construction-and-architectural-contracting-image_16117253.jpg">
+						<source src="video/intro.webm" type="video/webm">
+						<source src="video/intro.mp4" type="video/mp4">
+						<track kind="captions" src="video/captions-en.vtt" srclang="en" label="English" default>
+						<track kind="captions" src="video/captions-es.vtt" srclang="es" label="Espa&ntilde;ol">
+					</video>
+				</div>
+				<details class="transcript">
+					<summary>Read the video transcript</summary>
+					<p>Hello, my name is Hunter and I am the founder of Stonework Architecture Co. We started this firm in 2010 with a simple idea &mdash; that good design should feel timeless. Over the years we have worked on homes, offices, and community spaces across the region. Thank you for stopping by. If you want to chat about a project, reach out through our contact page.</p>
+				</details>
+			</section>
+		</main>
+
+		<footer>
+			<p>&copy; 2026 Hunter Evans &bull; Stonework Architecture Co.</p>
+		</footer>
+	</div>
+
+	<script src="js/script.js"></script>
+</body>
+</html>

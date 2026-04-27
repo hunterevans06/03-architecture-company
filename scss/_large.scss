@@ -1,0 +1,72 @@
+header {
+	padding: 40px 60px 20px 60px;
+}
+
+.logo {
+	width: 130px;
+}
+
+.company-name {
+	font-size: 3rem;
+	letter-spacing: 4px;
+}
+
+.tagline {
+	font-size: 0.95rem;
+	letter-spacing: 5px;
+}
+
+nav ul {
+	justify-content: flex-end;
+	padding: 0 50px;
+}
+
+nav li {
+	flex: 0 0 auto;
+}
+
+nav a {
+	padding: 18px 26px;
+	font-size: 0.95rem;
+}
+
+.intro {
+	padding: 70px 20px 50px 20px;
+	max-width: 1400px;
+	margin: 0 auto;
+}
+
+.intro h2 {
+	font-size: 3rem;
+	margin-bottom: 20px;
+}
+
+.intro p {
+	font-size: 1.1rem;
+	max-width: 720px;
+}
+
+.video-section {
+	padding: 60px 0 70px 0;
+}
+
+.video-section h2 {
+	font-size: 2.6rem;
+	padding-bottom: 30px;
+}
+
+.video-wrap {
+	max-width: 1400px;
+	margin: 0 auto;
+}
+
+.transcript {
+	max-width: 1400px;
+	margin: 0 auto;
+	padding: 30px 60px;
+}
+
+footer {
+	padding: 28px 60px;
+	font-size: 0.95rem;
+}
